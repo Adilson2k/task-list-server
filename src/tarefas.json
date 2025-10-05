@@ -1,0 +1,25 @@
+[
+  {
+    "id": 1,
+    "titulo": "Testando servidor Express.",
+    "descricao": "Servidor para gerenciar tarefas.",
+    "status": "pendente",
+    "criadaEm": "2025-10-05T13:05:20.705Z",
+    "atualizadaEm": "2025-10-05T13:09:13.372Z"
+  },
+  {
+    "id": 2,
+    "titulo": "Criar  Next.js Client",
+    "descricao": "Criar um frontend para consumir a api task-list.",
+    "status": "em_andamento",
+    "criadaEm": "2025-10-05T23:02:16.549Z",
+    "atualizadaEm": "2025-10-05T23:03:20.339Z"
+  },
+  {
+    "id": 4,
+    "titulo": "Estudar Typescript",
+    "descricao": "Estudar e apresentar os conceitos fundamentais de typescript.",
+    "status": "pendente",
+    "criadaEm": "2025-10-05T23:13:42.005Z"
+  }
+]
